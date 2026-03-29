@@ -1,0 +1,37 @@
+1. diff between final and immutable
+2. why we use abstraction , what is abstraction , what is use of that
+3. final class cha object change karu shakto
+	ans:
+		ClassAbcd abca = new ClassAbcd ("Java", 100);
+
+			final ClassAbcd abc = abca;
+
+			abca.setName ("Java Program");
+			abca.setAge(500);
+
+ 4. difference between deep copy and shallow copy	
+ 5. what is serializable interface
+ 6. why we implement serializable interface
+ 7. By how many ways we can create object in java
+ 8. clone does shallow copy by default.
+ 9. Exception 
+10. what is exception propagation in java
+    - 11. diff between throw and throws
+12. what is try with resource
+    - 13. in which cases finally block does not execute =>
+14. what are wrapper classes in java - using wrapper classes we can use the primitive datatypes in collection
+15. which methods present in iteration interface
+16. why for-each method is default - to override the method we cannot override static method
+17. diff between list and set - list can store duplicate , we store in sequence form (maintain insertion order)
+18. how we maintain insertion order in set  => internally array la call karto aani index + 1 karto
+19. diff between array list and linklist
+20. why we perform overloading?
+21. why we perform overriding?
+22. java madhe operator overloading fkt eka sathi hot => + , but why only for +
+23. fall safe and fall fast iterators?
+24. how the marker interface internally work ?
+25. marker interface ?
+26. why java made premitive datatypes immutable ?
+27. if we create a class then how can you prove that class is immutable => setter method nahiy so modify karu shakat nahi ,
+28. What is logger
+29.

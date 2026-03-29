@@ -1,0 +1,53 @@
+String Class :
+
+    String is nothing but the character array
+
+    String s= "Java";
+
+    Methods of String Class:
+        1.length(): Return the no of charatcters in the string
+            s.length(); //4
+
+        2.equals(): Compares the content in the string
+            s.equals(s1);
+
+        3.equalsIgnoreCase(): case-insensitive comparison
+            "java".equalsIgnoreCase("JAVA"); //true
+
+        4.chartAt(int index): Gets specific character
+            s.chartAt(0); //j
+
+        5.substring(): Extracts part of string
+            "Programming".substring(0,6); //Progra
+
+        6.contains(): Checks if text exists
+            email.contains("@");
+
+        7.indexOf() : Finds position.
+            "banana".indexOf("a");  // 1
+
+        8.replace(): Replaces characters or words.
+            "Java".replace("J", "K");  // Kava
+
+        9.toUpperCase() / toLowerCase()
+            name.toLowerCase();
+
+        10.trim(): removes extra spaces
+            "  hello  ".trim();  // hello
+
+
+what does intern() method do ?
+
+Dump //snapshot
+1) Heap dump => hprof  -- heap memory madhe kiti object create zale dakhavt he dump
+    heap => A file that contains a snapshot of all objects present in the JVM heap memory at a particular time.
+
+When the error occurs : 1. OutOfMemory
+                        2. stackOverFlow
+
+Srring literal : it stores in SCP or from java 8 stores in metaspace
+                  so if we want to call GC in SCP : ?
+
+Final vs Immutable : immutable is for object : we can reassign the reference it just creates the new obj
+                     final is for reference : we can not reassign the refernce , final class la extend karu shkat nahi , final method la override karu shkat nahi
+

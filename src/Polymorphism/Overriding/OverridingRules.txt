@@ -1,0 +1,11 @@
+#Overriding rules
+
+   1. 2 class madhe hot => parent child relationship pahije
+   2. Method Signature same pahije => e.g. fun(int)
+   3. Return type same pahije => je premitive aasel tr exact match pahije
+                                 Aani class aasel tr co-varent return type pahije
+                                        - Parent var aani child khali
+   4. Scope vadhu shakto kiva same pan theu shakto => kami kela tr error
+   5. Parent madhe private aasel tr override hot nahi
+   6. parent madhe final aasel tr override hot nahi
+   7.

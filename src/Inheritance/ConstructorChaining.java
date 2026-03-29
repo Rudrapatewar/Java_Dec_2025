@@ -1,0 +1,21 @@
+package Inheritance;
+
+class Parent{
+    Parent(){
+        System.out.println("Parent Constructor");
+    }
+}
+
+class Child extends Parent{
+    Child(){
+        System.out.println("Child Constructor");
+    }
+}
+
+public class ConstructorChaining {
+    public static void main(String[] args) {
+        Parent p = new Parent();
+        System.out.println("-------------");
+        Child c = new Child();
+    }
+}

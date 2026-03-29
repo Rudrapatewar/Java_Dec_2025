@@ -1,0 +1,6 @@
+TO make custom immutable class
+    1. Make class final -> can not be extend
+    2. varibales/fields must be private and final
+    3. Initialize the varibales using Constructor
+    4. provide only getter methods
+    5. if your immutable class contains reference to your mutable class then make copy ()

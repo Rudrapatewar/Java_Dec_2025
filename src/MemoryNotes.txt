@@ -1,0 +1,6 @@
+basically memory is divided into the two types => heap and stack
+
+Heap => divided into two types
+    -young generation and old generation
+
+Java (JVM) Heap Memory Structure

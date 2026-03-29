@@ -1,0 +1,32 @@
+Inheritance:
+
+-RealLife Example
+    -    ICC
+          |
+    BCCI  ECB  PCB
+     |
+    IPL
+
+    i.e, ICC is parent of BCCI , PCB , ECB and BCCI is the parent of IPL
+
+- What is Inheritance => we can get all the methods of one class in another class
+- why we use it => code reusability ,for method overriding in polymorphism , IS-A relationShip , Eaiser Maintance
+
+- in bytecode Invok special means super keyword
+- obj tayar kela ki constructor la call jato
+- Constructor chaing aaste inheritance madhe (Addhi parent kade jato mg khali yeto)
+- Constructor , Static block , instace block inherit hot nahit
+
+-- Types:-
+
+    1.Multiple Inheritance
+        - it is not allowed in the java
+            -because of ambiguity
+                -ambiguity happnes because if both parents have same method
+            -because of daimaond problem
+                -Diamond problem menas jvm gets confused which construtor he have to call
+
+    2.
+
+
+

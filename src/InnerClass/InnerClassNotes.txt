@@ -1,0 +1,16 @@
+    - Inner class outer class var fully depend aasto
+    - Inner class madhe static chalt nahi => A non-static inner class cannot have static members because it is tied to an instance of the outer class, while static belongs to the class itself (no instance needed).
+    - Inner class cha parent class object class aasto , outer class nahi
+    - Outer class => .class file
+    - Inner class => Outer$Inner.class
+    - Parent child relation nast
+    - we can use the final keyword in inner class
+
+   -this$0 : this is a complier generated refenrce inside the inner class that points to the outer class obj
+    -this : referes to the current obj
+    -$ : Separator used by complier for systhematic names
+    -0 : index of the outer class referance
+
+//Anonymous inner class
+    - 1 time use
+    -

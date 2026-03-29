@@ -1,0 +1,46 @@
+Object class - it is parent class of all classes
+
+Methods in Object class:
+    1.toString():- Returns a string representation of the object.
+                    Default behaviour: it will return ClassName@HexadecimalHashCode
+                    if we override it will give proper ans
+                        class Student {
+                            String name;
+                            int roll;
+
+                           Student(String name, int roll) {
+                                this.name = name;
+                                this.roll = roll;
+                            }
+
+                            public String toString() {
+                                return name + " - " + roll;
+                            }
+                        }
+    2.equals(Object obj):- Compares two objects for equality.
+                            Default behavior: checks memory address(reference comparison)
+                            we have to override :- To compare object data instead of memory location.
+                            example :
+                            public boolean equals(Object obj) {
+                                          Student s = (Student) obj;
+                                          return this.roll == s.roll;
+                            }
+
+    3.hasCode():- Returns the integer hash value of the object
+                   why imp : used in HashMap , HashSet ,HashTable
+
+    4.getClass() :- Returns runtime class information of the object.
+                     example: obj.getClass();
+
+    5.clone() :-  Creates and returns a copy of the object.
+                    imp : class must be implemented the cloneable iterface
+                      example:protected Object clone() throws CloneNotSupportedException
+
+    6. finalize() :- Called by Garbage Collector before destroying object
+                        Not in use now
+
+    7.wait() :- Makes current thread wait until another thread notifies it
+
+    8. notify() :- wokes up waiting thread
+
+    9.notifyAll() :- wakes all waiting thread

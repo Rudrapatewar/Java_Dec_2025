@@ -1,0 +1,20 @@
+what is datatypes in java?
+
+types of data types?
+1. primitive        - byte , short , int , long  , float , double , char , boolean
+2. Non-primitive    - A) In-built
+                      B) User-defined
+
+Narrowing   vs widening
+
+
+upcasting vs downcasting
+
+referenace type = object type
+parent = child //upcasting
+child = parent // downcasting - not supported
+eg. all mangoes are fruits but
+    all fruits are not mangoes
+
+
+
