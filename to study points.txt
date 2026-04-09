@@ -34,4 +34,4 @@
 26. why java made premitive datatypes immutable ?
 27. if we create a class then how can you prove that class is immutable => setter method nahiy so modify karu shakat nahi ,
 28. What is logger
-29.
+29. SOLID Principles of Java\

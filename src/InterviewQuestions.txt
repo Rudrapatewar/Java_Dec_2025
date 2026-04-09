@@ -1,0 +1,328 @@
+1. What is OOP?
+    OOP is the programming approach where we design programs using objects and classes instead of just
+    functions and logic
+    e.g. think of Car
+            Properties => color , speed , model
+            Actions => start(), stop()
+        in OOP
+            Car = Object
+            Bluprint of car = class
+
+2. Core concepts of OOP
+
+    1.Inheritance
+    2.Polymorphism
+    3.Encapsulation
+    4.Anstraction
+
+
+    1. Inheritance :
+        One class acquires properties and behavior of another class
+        e.g.
+            Class LandRover
+                Defender extends all properties of LandRover + Own
+
+    2. Polymorphism :
+        Same method name but different behavior
+        e.g.
+            Person speaks differently
+                With friends 😄
+                With teacher 😐
+
+        Two types of Polymorphism
+            1.OverLoading => same class
+            2.OverRiding => diff class , Parent-child relationship req.
+
+
+    3. Encapsulation :
+        Wrapping data and methods into a single unit and restricting direct access(Hiding Data)
+        e.g.
+            Think of a bank account:
+                You cannot directly change balance ❌
+                You use methods like deposit() / withdraw() ✅
+
+    4.Absraction
+        Hiding internal implementation and showing only essential details (hiding Implementation)
+        e.g.
+            you are driving a car but you don't know how the engine is built.. etc
+
+25. Diff between Encapsulation and Abstraction :
+
+      Features              Encapsulation                      Abstraction
+      Def                Hiding data and restricting           Hiding internal Implimentation and showing
+                         from direct access                    only essential features
+
+      purpose            Security and control                   Simplicity and usability
+
+      e.g.               Bank                                    Mobile internal
+
+      With the help      Private Variables ,                   Abstract class/ Interface
+      of                  getters , setters
+
+      Access level       Controls assess using                 Provides only required functionality
+                         modifiers(private,public)
+
+      keyword used       private , public                       abstract , interface
+
+3. diff class obj
+
+    Class: A class is a blueprint or template used to create objects
+           e.g.
+            Think of Car blueprint
+                It defines:
+                    color
+                    speed
+                    engine
+            But it is not actual obj
+        -Memory is not allocated
+
+
+    Obj : An object is an instance of a class (real-world entity created from class)
+        e.g. Blueprint of class : Car class
+             Actual car : Object
+
+        You can have many obj of class
+        - Memory is allocated
+
+4. what is method and variable
+    Variables : stores the values
+        e.g. : int age = 10;
+
+    Methods : used to perform actions or operations
+        e.g. void printAge();
+
+
+5. what are types of methods
+    1. Based on the return type
+        void, non-void
+    2. Based on Parameter
+        No parameter , Parametrized Method
+    3. Based on Usage
+        static , instance
+    4. Special types
+        Abstract , Final
+
+6. diff primitive and non-primitive data type
+    Primitive : Basic data types
+                Actual value
+                Faster
+                No methods
+                e.g. int , char , boolean
+    e.g : like carrying the real cash in pocket
+
+    Non-Primitve : Derived
+                   Stores the Address(Refernce)
+                   Slower
+                   can be null
+                   have methods
+                   e.g. String , Array , Object
+    e.g. :- like carrying the debit card
+
+
+7. diff final and immutable
+
+        final : keyword
+                applies to : varibale , obj , class
+                Cannot reasign the value
+                e.g. final int x =;
+
+        immutable : concept/property
+                    applies on : Object
+                    Cannot change obj state
+                    e.g. String
+
+8. how many types of copies in java
+        Shallow copy
+        Deep copy
+
+9. explain that copies
+        Shallow copy
+            Copies the refernce (Address) not the actual nested obj
+            Memory : same
+            Changes affect : both obj
+            Performance : Faster
+            Not tread safe
+            clone() by default
+            e.g. :- giving the duplicate key of house to someone
+                    But access the same house
+
+        Deep Copy
+            Copies everything including nested obj
+            So both obj are completely independent
+            Memory : new memory
+            Changes affect : independent
+            Thread safe
+            clone() we have implemented manually
+            e.g. : building the exact same house
+                    Same design, but fully independent
+
+10. diff list and set
+        List : it stores the elements in specific order
+               it allows duplicates
+               It maintain insertion order
+               Access using index
+               e.g. ArrayList , LinkedList
+        Real life :
+                Like a playlist
+                    Song can be repeated
+                        order matters
+
+        Set : It Stores only unique elements
+              It does not allow duplicate
+              No indexing
+              Order depends on type (HashSet, LinkedHashSet, TreeSet)
+              Access by iteration
+              e.g. HashSet , TreeSet
+        Real life :
+                Like a guest list at VIP party
+                    Each person enters only onces
+
+11. draw collection hierarchy
+
+
+12. diff equals and hashcode
+        Equals :
+            compares actual data (content)
+            checks logical equality of two objects
+                e.g. s1.equals(s2)
+
+        HashCode() :
+            Returns an integer value (hash code)
+            Used to store objects in hash-based Collection like HashMap , HashSet
+            usually same content same hashCode(str = "Rudra" and str1 = new String("Rudra"))
+                e.g. s1.hashCode();
+                     s2.hashCode();
+13. contract between equals and hashcode method
+
+14. Arraylist vs LinkedList
+           ArrayList :
+                    Dyanamic Array
+                    Uses resizeable array internally
+                    Fast for accessing elements
+                    slow for insertion/deletion in middle (Shift req)
+                    e.g.
+                        ArrayList<Integer> list = new ArrayList<>();
+                        list.add(10);
+                        list.add(20);
+           Real life :
+                    Like a row of parked cars
+                        To insert in middle we need the -> shift of cars
+
+           LinkedList :
+                    Node-Based
+                    Uses Nodes connected with pointers
+                    Fast for insertion/deletion (No shifting)
+                    Slow for accessing elements
+                    e.g.
+                        LinkedList<Integer> list = new LinkedList<>();
+                        list.add(10);
+                        list.add(20);
+           Real life :
+                    Like a train
+                        Add/remove coaches easily
+                        But finding coach take time
+
+15. when to use for loop and when to use while loop
+    For loop :
+        When count is known
+        Structure : Compact (init + condition )
+        Use case : Counting
+
+    While loop :
+        When condition is unknown
+        structure : Separate steps
+        Use case : Condition based
+
+16. While vs do-while
+        While loop (Entry Controlled) :
+                Condition is checked before the execution
+                int i = 5;
+
+                while (i < 3) {
+                    System.out.println("Hello");
+                }
+                o/p : nothing will print Because the condition checked before
+        Real life :
+                Like checking ticket before the entering  in cinema hall
+
+
+        do-while loop (Exit Controlled) :
+                    Condition is checked before the execution
+                    int i = 5;
+
+                    do {
+                        System.out.println("Hello");
+                    } while (i < 3);
+
+                    o/p : Prints Hello on time because it checks condition later
+        Real life:
+                Like entering a free trial gym
+                Atleast try once
+
+
+17. catch madhe error takata yet ka => ho this is called as rethrowing
+18. catch madhe obj taku shakto ka => yes but only specific type like subclass of Throwable
+19. Java 8 features :
+            1.Lamda Expression :- Write functions in a short, clean way
+            2.Functional Interface :- Interface with only one abstract method
+            3.Stream API : Process collection like pipeline
+            4.Default Methods : Methods inside the interface with body
+            5.Static Methods :
+            6.Optional Class : Avoid NullPointerException
+            7.Date and time API : New improved date and time classes
+            8.ForEach loop :
+                    e.g int arr[] = {10, 20, 30};
+                        //for loop
+                           for (int i = 0; i < arr.length; i++) {
+                               System.out.println(arr[i]);
+                           }
+
+                         // for each loop
+                            for (int num : arr) {
+                                System.out.println(num);
+                            }
+
+                         //Syntax
+                            for(datatype variable : collection){
+                                //code to execute
+                            }
+
+20. what is diamond problem
+        it happens when a class inherits form two classes/interfaces that have same methods
+        Then ambiguity occurs :
+            which method to call
+            which constructor to call
+
+21. how to solve diamond problem
+        using interface
+
+22. fail safe vs fail fast
+        Fail fast :
+            Immediately throws exception if collection is modified during iteration
+            e.g.
+                List<Integer> list = new ArrayList<>();
+                list.add(10);
+                list.add(20);
+
+                for(Integer i : list){
+                    list.add(30); //X modification
+                }
+                o/p: ConcurrentModificationException
+
+        Fail-safe Iterator
+            Works on a copy of collection, so no exception
+            e.g.
+                CopyOnWriteArrayList<Integer> list = new CopyOnWriteArrayList<>();
+                list.add(10);
+                list.add(20);
+
+                for (Integer i : list) {
+                    list.add(30);   // ✅ allowed
+                }
+
+
+23. thread life cycle
+
+
+
+24. why wait method is in obj class

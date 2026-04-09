@@ -1,8 +1,11 @@
 throw - it used to explicitly throw n exception
         e.g You throw the ball
+        - we use at runtime karan compile time la use kel tr method signature madhe throws madhe exception
+        lihav lagat(Unchecked Exception)
 
 throws - it is used to declare exception that a method may throw
         e.g. You warn someone :"Ball might come to you"
+        - throws aapan compile time sathi use karto (Checked Exception)
 
 Note : Exception chya catch madhe child chya aadhi parent aala nahi pahije jr aala tr error yeto
             - e.g. FileNotFound chya aadhi IOException lihila tr error yeyil

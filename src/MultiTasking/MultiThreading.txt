@@ -1,0 +1,6 @@
+
+
+sequential :
+
+
+There are two types of sequential : Blocking and Non-Blocking

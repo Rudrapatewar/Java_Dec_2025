@@ -1,0 +1,7 @@
+Abstraction Rules:
+
+1. Jr class madhe ek pan method jr abstract aasel tr class la abstract karav lagat
+2. Abstract class ch obj banavt nahi => karan to incomplete class aahe
+3. je ekhada class abstract aasel aani child class ne tela extend kel tr child class la compulsory tya abstract method la body dyav lagte nahi tr class la abstract karav lagt tas kel nahi tr error yeto
+4. Abstract class cha obj banat nahi pan Constructor aasto => instance variable initialize karayla aani constructor chaining maintain karayla
+5.

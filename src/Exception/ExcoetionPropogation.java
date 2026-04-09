@@ -3,6 +3,7 @@ package Exception;
 public class ExcoetionPropogation {
 
         void m3() {
+
             int x = 10 / 0; // error
         }
 

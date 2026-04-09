@@ -6,6 +6,7 @@ class Parent8{
         System.out.println("In parent fun");
     }
 }
+
 class Child8 extends Parent8{
     static void fun(){
         System.out.println("In child fun");
@@ -16,7 +17,4 @@ public class Rule8 {
         Parent8 obj = new Child8();
         obj.fun(); // it will give parent obj
     }
-
-
-
 }
