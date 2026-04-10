@@ -1,0 +1,63 @@
+Multithreading
+
+What is thread ?
+    => small independent part of a execution within program
+    => it is a lightweight process
+    => separate path of execution within a process
+
+Why should we use threads?
+    => perform multiple tasks in parallel
+    => reduce execution time
+    =>
+
+Reflection API:
+    =>class private method
+    =>constructor
+    =>methods
+    =>runtime behavior change
+
+we can create a thread by 2 ways :
+    1. Extending the thread class
+    2. Implementing the Runnable Interface (Preferred)
+
+Runnable is Preferred Because:
+    Java does not support the multiple inheritance
+    You can extend another class + still use Runnable
+    More Flexible and clean design
+
+We can use the lambada function in Runnable
+    Advantages :
+        No extra class needed
+        very short code
+        clean and modern
+        e.g.
+            public class Abc{
+               public static void main(String [] args){
+                    Thread t = new Thread(() -> {
+                        sop("Thread is running using lambda");
+                    });
+
+                    t.start(); // imp without this nothing will print
+               }
+            }
+
+Thread Methods :
+    
+sequential :
+
+
+There are two types of sequential : Blocking and Non-Blocking
+
+
+
+Remember 3 pillars:
+👉 Creation
+Thread / Runnable
+
+👉 Control
+start(), sleep(), join()
+
+👉 Problems
+Race condition
+Deadlock
+Synchronization
