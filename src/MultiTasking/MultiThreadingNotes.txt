@@ -42,8 +42,30 @@ We can use the lambada function in Runnable
             }
 
 Thread Methods :
-    
-sequential :
+        1.sleep => stops the current thread for the given miliseconds
+        2.join => wait for another thread to complete
+        3.yield => You go first if you want
+                    It is a static method that hints the thread schedular to pause the thread and
+                    allow other thread of same priority to execute , but it does not guarantee
+                    that the current thread will stop
+
+Methods for the inter-thread Communication
+    wait() => pauses the thread
+    notify() => wakes one waiting thread
+    notifyAll() => wakes all waiting threads
+  --Must be used in synchronized block/object lock
+    if we used outside the synchronized gives => runtime error => IllegalMonitorStateException
+
+
+
+DeadLock:
+    Deadlock is a situation where two or more thread are stuck forever waiting for each other to
+    release resources
+
+
+sequential : Tasks are performed one after another in order, not at the same time.
+Concurrency : Concurrency means multiple tasks are in progress at the same time, but not
+              necessarily executing at the exact same instant.
 
 
 There are two types of sequential : Blocking and Non-Blocking
